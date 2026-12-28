@@ -1,0 +1,57 @@
+# macOS
+.DS_Store
+
+# IDEs
+.idea/
+.vs/
+*.user
+*.suo
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# .NET
+bin/
+obj/
+TestResults/
+*.nupkg
+
+# Node.js
+node_modules/
+coverage/
+
+# Expo / React Native
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# Expo generated native projects
+/apps/viewer/ios/
+/apps/viewer/android/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Blender backups
+*.blend[0-9]*
+*.blend@
+
+# Local generated scene exports
+/exports/
+
+# Certificates and credentials
+*.pem
+*.p12
+*.key
+*.jks
+*.keystore
+*.mobileprovision
