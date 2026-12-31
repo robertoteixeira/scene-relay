@@ -19,10 +19,12 @@
 
 ## Affected Components
 
-- [ ] Server (.NET)
-- [ ] Viewer (React Native)
+- [ ] Server (ASP.NET Core)
+- [ ] iOS Viewer (Swift / UIKit)
+- [ ] Android Viewer (Kotlin / Jetpack Compose)
 - [ ] Blender Add-on (Python)
-- [ ] Infrastructure
+- [ ] Communication Protocol
+- [ ] Infrastructure / CI/CD
 - [ ] Documentation
 
 ## Testing
