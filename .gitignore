@@ -21,19 +21,30 @@ obj/
 TestResults/
 *.nupkg
 
-# Node.js
-node_modules/
-coverage/
+# iOS / Xcode
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.xcarchive
+*.ipa
+*.dSYM
+*.dSYM.zip
+/apps/ios/build/
 
-# Expo / React Native
-.expo/
-dist/
-web-build/
-expo-env.d.ts
+# Swift Package Manager
+.build/
+.swiftpm/xcode/xcuserdata/
 
-# Expo generated native projects
-/apps/viewer/ios/
-/apps/viewer/android/
+# Android / Gradle
+.gradle/
+.kotlin/
+local.properties
+/apps/android/**/build/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+captures/
 
 # Python
 __pycache__/

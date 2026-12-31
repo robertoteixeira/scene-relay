@@ -17,9 +17,13 @@ indent_size = 4
 [*.{csproj,props,targets}]
 indent_size = 2
 
-# TypeScript / JavaScript
-[*.{ts,tsx,js,jsx}]
-indent_size = 2
+# Swift
+[*.swift]
+indent_size = 4
+
+# Kotlin / Kotlin DSL
+[*.{kt,kts}]
+indent_size = 4
 
 # Python
 [*.py]
