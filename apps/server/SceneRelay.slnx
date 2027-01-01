@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/SceneRelay.Server/SceneRelay.Server.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/SceneRelay.Server.IntegrationTests/SceneRelay.Server.IntegrationTests.csproj" />
+  </Folder>
+</Solution>
